@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex</title>
+    <script src="https://kit.fontawesome.com/0d953e133b.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header>
+      <h1 class="title">Pokédex</h1>
+      <i class="tooltip-icon far fa-question-circle"></i>
+      <div class="search-options-wrapper">
+        <div class="search-options">
+          <div class="search-form-wrapper">
+            <form class="search-form">
+              <input type="text" name="searchbar" id="searchbar" placeholder="Type in a pokémon name...">
+            </form>
+          </div>
+          <div class="poke-type-selection">
+            <label for="poke-types">Select a type: </label>
+            <select name="poke-types" id="poke-types">
+              <option value="">--Please choose an option--</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <div id="pokemon-container"></div>
+    </main>
+    <footer>
+      <a href="#" class="page-up" aria-label="To the top of the page"><i class="far fa-arrow-alt-circle-up"></i></a>
+    </footer>
+  <script src="index.js"></script>
+  </body>
+</html>
